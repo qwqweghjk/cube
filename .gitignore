@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 构建产物
+build/
+dist/
+release/
+
+# 运行时缓存与用户数据
+cache/
+recordings/
+screenshots/
+settings.json
+sequences.json
+states.json
+
+# 课程脚本与内部资料（不随代码上传）
+scripts/
+参考资料/
+A最新需求.txt
+需求.txt
+脚本生成要求.txt
+
+# 离线语音模型（单个文件超过 GitHub 100 MB 限制）
+assets/voice_models/
+
+# 编辑器 / 系统
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
