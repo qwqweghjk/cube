@@ -31,3 +31,6 @@ assets/voice_models/
 .vscode/
 .DS_Store
 Thumbs.db
+
+# 笔记素材（不随代码上传）
+小红书笔记/
